@@ -1,0 +1,36 @@
+# IDEA 相关
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Java 编译产物
+target/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven / Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Spring Boot
+*.log
+*.pid
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# 环境配置
+.env
+.env.*
+application-local.yml
+application-dev.yml
