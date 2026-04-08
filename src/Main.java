@@ -43,5 +43,6 @@ public class Main {
         double perimeter = a + b + c;
         System.out.printf("该三角形是%s，周长为%f\n", type, perimeter);
         System.out.println("hello word!");
+        System.out.println("hello git");
     }
 }
